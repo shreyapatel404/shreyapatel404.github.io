@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shreya Patel | Cybersecurity projects</title>
+  <meta name="claude:search" content="Personal cybersecurity portfolio site for Shreya Patel. Visitors open security projects to read the method, outcome and evidence and compare alert counts before and after tuning. Deep purple with violet and red, with an animated shield. Also: personal website, project hub.">
+  <meta name="description" content="Security projects by Shreya Patel: intrusion detection, cloud incident response, digital forensics and malware analysis.">
+  <meta property="og:title" content="Shreya Patel | Cybersecurity projects">
+  <meta property="og:description" content="Intrusion detection, cloud incident response, digital forensics and malware analysis.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#120a24">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 22'%3E%3Cpath d='M10 1l8 3v6c0 6-4 9-8 11-4-2-8-5-8-11V4z' fill='%23b98aff'/%3E%3Cpath d='M6 11l3 3 5-6' fill='none' stroke='%231a0838' stroke-width='2.4'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@700&family=IBM+Plex+Sans:wght@400;600&family=JetBrains+Mono:wght@400;600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <a class="brand" href="#top"><svg viewBox="0 0 20 22" aria-hidden="true"><path d="M10 1l8 3v6c0 6-4 9-8 11-4-2-8-5-8-11V4z" fill="#b98aff"/><path d="M6 11l3 3 5-6" fill="none" stroke="#1a0838" stroke-width="2.4"/></svg>Shreya Patel</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav" class="nav" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#learning">Labs</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="hero-band" id="top">
+      <section class="hero wrap">
+        <div>
+          <h1>Shreya Patel</h1>
+          <p class="headline">I write detections, then investigate what they catch.</p>
+          <p class="intro">
+            I'm a cybersecurity analyst working across network detection, digital forensics
+            and malware analysis. This site is where I show the work itself: what I set up,
+            what I found and what I got wrong the first time.
+          </p>
+          <div class="actions">
+            <a class="btn btn-main" href="#projects">See the projects</a>
+            <a class="btn" href="#contact">Let's connect</a>
+          </div>
+        </div>
+        <canvas id="net" role="img" aria-label="A shield at the center of a network. Violet traffic passes through while red threats are blocked at its edge."></canvas>
+      </section>
+    </div>
+
+    <section class="glance" aria-label="Alert tuning result">
+      <figure class="wrap glance-in alerts" aria-labelledby="alerts-title">
+        <div>
+          <h2 id="alerts-title">Same attack, far less noise</h2>
+          <p class="alerts-total" aria-live="polite"><strong id="alert-count">305</strong> Suricata alerts</p>
+          <div class="toggle" role="group" aria-label="Rule tuning">
+            <button type="button" data-state="before" aria-pressed="true">Before tuning</button>
+            <button type="button" data-state="after" aria-pressed="false">After tuning</button>
+          </div>
+          <figcaption>
+            Each dot is one alert from my lab. The same attack commands ran both times.
+            All five detections still fire after tuning.
+            <a href="#project-ids-lab">Read how I tuned it</a>
+          </figcaption>
+        </div>
+        <div>
+          <div class="dots" id="dots" aria-hidden="true"></div>
+          <ul class="legend" id="legend"></ul>
+        </div>
+      </figure>
+    </section>
+
+    <section class="wrap about" id="about">
+      <h2>About</h2>
+      <div class="about-body">
+        <p class="lead">
+          An alert is only a claim. I like the part that comes next: opening the packets,
+          checking the server's logs and deciding whether the attack was real and whether it worked.
+        </p>
+        <p>
+          That interest runs through my master's in cybersecurity at UNC Charlotte, where I also
+          helped teach operating systems, networks and cyber defense. Before that I studied computer
+          engineering, then interned in network monitoring and in machine learning, so I'm comfortable
+          moving between packet captures, Linux systems and Python.
+        </p>
+      </div>
+      <div class="now">
+        <article>
+          <span data-art="sessiontrace"></span>
+          <h3>Building</h3>
+          <p>A Microsoft 365 account takeover where I play every part: the attacker, the analyst who spots it and the responder who shuts it down.</p>
+          <a href="#project-sessiontrace">See SessionTrace</a>
+        </article>
+        <article>
+          <span data-art="breach-investigation"></span>
+          <h3>Enjoy most</h3>
+          <p>Working out what really happened, wherever it starts: a noisy alert, a deleted file, a suspicious program or a lab that won't run.</p>
+          <a href="#projects">See my projects</a>
+        </article>
+        <article>
+          <span data-art="ids-lab"></span>
+          <h3>Getting better at</h3>
+          <p>Connecting network, cloud, systems and code, then explaining the risk in words that anyone on the team can act on.</p>
+          <a href="#skills">See my skills</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="skills" id="skills">
+      <div class="wrap">
+        <h2>Skills</h2>
+        <p class="sub"><span class="key">Highlighted</span> skills have public evidence on <a href="https://github.com/shreyapatel404/" target="_blank" rel="noopener">my GitHub</a>. The others come from study, training and current projects.</p>
+        <div class="skill-list" id="skill-list"></div>
+      </div>
+    </section>
+
+    <section class="projects" id="projects">
+      <div class="wrap">
+        <h2>Projects</h2>
+        <p class="sub">Open a project for the objective, the method and the outcome. Evidence is linked wherever it is public, and my code is on <a href="https://github.com/shreyapatel404/" target="_blank" rel="noopener">GitHub</a>.</p>
+        <div class="cards" id="project-cards"></div>
+        <noscript>
+          <p>The project details need JavaScript. You can also read my work on
+          <a href="https://github.com/shreyapatel404/" target="_blank" rel="noopener">GitHub</a>.</p>
+        </noscript>
+      </div>
+    </section>
+
+    <section class="wrap block" id="experience">
+      <h2>Experience</h2>
+      <p class="sub">What each role was really about, and what I took from it. My full history is on <a href="https://www.linkedin.com/in/shreyap03/" target="_blank" rel="noopener">LinkedIn</a>.</p>
+      <div class="jobs" id="experience-list"></div>
+    </section>
+
+    <section class="wrap block" id="learning">
+      <h2>Practical learning</h2>
+      <p class="sub">Training, labs and study.</p>
+      <div class="grid" id="learning-list"></div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <h2>Let's connect</h2>
+        <p>I'm happy to walk through a detection, an investigation or a decision I made.</p>
+        <div class="actions">
+          <a class="btn btn-main" href="https://www.linkedin.com/in/shreyap03/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+          <a class="btn" href="https://github.com/shreyapatel404/" target="_blank" rel="noopener">Visit my GitHub</a>
+          <a class="btn" id="email" href="mailto:shreyaskp2003@gmail.com">Email me</a>
+        </div>
+        <p id="email-note" role="status"></p>
+        <p class="note">All attack traffic shown here was generated in isolated labs that I control.</p>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="viewer" id="viewer" aria-labelledby="viewer-title">
+    <div class="viewer-bar">
+      <span>Project</span>
+      <button type="button" id="viewer-close">Close</button>
+    </div>
+    <div class="viewer-body" id="viewer-body"></div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
